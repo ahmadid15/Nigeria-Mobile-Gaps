@@ -20,7 +20,7 @@ How did mobile internet performance in Nigeria change between Q3 2024 and Q3 202
 
 ![Download speed by state](results/maps.png)
 ![State ranking](results/state_ranking.png)
-![National trend](results/national_trend.png)
+![National trend](national_trend.png)
 
 ## Method
 
